@@ -1,0 +1,10 @@
+{
+  "name": "daily-logic-number",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A daily number logic puzzle game for browser users.",
+  "scripts": {
+    "dev": "python3 -m http.server 4174",
+    "check": "node --check app.js"
+  }
+}

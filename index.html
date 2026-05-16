@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daily Logic Number Puzzle - Free Online Game, No Download</title>
+    <meta name="description" content="Play a free daily logic number puzzle online. Use clues to guess today's hidden number in six tries. No download or sign-up required.">
+    <link rel="canonical" href="https://daily-logic-number.vercel.app/">
+    <meta property="og:title" content="Daily Logic Number Puzzle">
+    <meta property="og:description" content="Guess today's hidden number using logic clues. No equations, no download, one puzzle every day.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://daily-logic-number.vercel.app/">
+    <meta name="twitter:card" content="summary">
+    <!-- Add the Google Search Console verification meta tag here after creating the property. -->
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game" aria-labelledby="page-title">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">One number. A few clues. Six guesses.</p>
+            <h1 id="page-title">Daily Logic Number</h1>
+          </div>
+          <div class="stats" aria-label="Puzzle stats">
+            <div>
+              <span id="puzzleNumber">#000</span>
+              <small>Puzzle</small>
+            </div>
+            <div>
+              <span id="streakCount">0</span>
+              <small>Streak</small>
+            </div>
+          </div>
+        </header>
+
+        <p class="intro">Guess today's hidden number using logic clues. No math equations. No download. One puzzle every day.</p>
+
+        <div class="play-area">
+          <section class="clues" aria-labelledby="clue-title">
+            <h2 id="clue-title">Today's Clues</h2>
+            <ul id="clueList"></ul>
+          </section>
+
+          <section class="board-wrap" aria-label="Game board">
+            <div id="board" class="board"></div>
+            <p id="message" class="message" role="status" aria-live="polite">Enter a 4-digit number with no repeats.</p>
+          </section>
+
+          <section class="keypad" aria-label="Number keypad">
+            <button type="button" data-key="1">1</button>
+            <button type="button" data-key="2">2</button>
+            <button type="button" data-key="3">3</button>
+            <button type="button" data-key="4">4</button>
+            <button type="button" data-key="5">5</button>
+            <button type="button" data-key="6">6</button>
+            <button type="button" data-key="7">7</button>
+            <button type="button" data-key="8">8</button>
+            <button type="button" data-key="9">9</button>
+            <button type="button" class="wide" data-action="backspace" aria-label="Backspace">⌫</button>
+            <button type="button" data-key="0">0</button>
+            <button type="button" class="wide accent" data-action="enter">Enter</button>
+          </section>
+        </div>
+
+        <section id="resultPanel" class="result-panel" hidden>
+          <div>
+            <h2 id="resultTitle">Solved</h2>
+            <p id="resultText"></p>
+          </div>
+          <div class="result-actions">
+            <button type="button" id="resetButton" class="secondary">Reset</button>
+            <button type="button" id="shareButton">Share</button>
+          </div>
+        </section>
+      </section>
+
+      <section class="explain" aria-labelledby="how-title">
+        <div>
+          <h2 id="how-title">How To Play</h2>
+          <p>Use the clues to guess the four-digit hidden number. Green means the digit is correct and in the right place. Yellow means the digit is in the number but in another spot. Dark means the digit is not used.</p>
+        </div>
+        <div>
+          <h2>A Puzzle Like Wordle, But With Numbers</h2>
+          <p>Daily Logic Number is a number logic puzzle, not a math equation game. You do not need formulas. You only need deduction, elimination, and a few good guesses.</p>
+        </div>
+        <div>
+          <h2>Free Online Puzzle, No Download</h2>
+          <p>There is a new daily logic puzzle online every day. Play in your browser on desktop or mobile with no sign-up, no app install, and no account.</p>
+        </div>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">FAQ</h2>
+        <details>
+          <summary>Is Daily Logic Number free?</summary>
+          <p>Yes. The daily number puzzle is free to play online.</p>
+        </details>
+        <details>
+          <summary>Do I need to download anything?</summary>
+          <p>No. The game runs in your browser with no download and no sign-up.</p>
+        </details>
+        <details>
+          <summary>Is this a math puzzle?</summary>
+          <p>It uses numbers, but the challenge is logic. You guess by reading clues and feedback, not by solving equations.</p>
+        </details>
+        <details>
+          <summary>Is there a new puzzle every day?</summary>
+          <p>Yes. A new hidden number is generated each day from your local date.</p>
+        </details>
+      </section>
+    </main>
+
+    <script>
+      window.DLN_GA_ID = "G-NKTJR9MS3X";
+    </script>
+    <script src="analytics.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
